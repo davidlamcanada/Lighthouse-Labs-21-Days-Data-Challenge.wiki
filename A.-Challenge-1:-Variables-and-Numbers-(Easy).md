@@ -1,5 +1,6 @@
 # Challenge 1: Variables and Numbers (Easy)
-## Dot wants to find a connection to Europe that will give them the best value per hour of travel time. The following tickets are available for the connection:
+
+Dot wants to find a connection to Europe that will give them the best value per hour of travel time. The following tickets are available for the connection:
 
 Vancouver - Toronto: 250 CAD, travel time 3.5 hours
 Vancouver - Ottawa: 280 CAD, travel time 4 hours
