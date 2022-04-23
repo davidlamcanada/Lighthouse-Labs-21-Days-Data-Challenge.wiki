@@ -7,7 +7,7 @@ We are traveling with Dot around the world and applying our data skills to every
 
 https://data-challenge.lighthouselabs.ca/
 
-### Challenge 1 - Variables and Numbers (Easy) 
+### [Challenge 1 - Variables and Numbers (Easy)](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge.git)
 ### Challenge 2 - Strings and the Print Function (Easy)
 ### Challenge 3 - Lists (Easy)
 ### Challenge 4 - Dictionaries (Easy)
