@@ -9,24 +9,44 @@ https://data-challenge.lighthouselabs.ca/
 
 ## Challenges
 
-### [Challenge 1 - Variables and Numbers](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/A. Challenge-1)
-### [Challenge 2 - Strings and the Print Function](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/B. Challenge-2)
-### [Challenge 3 - Lists]()
-### [Challenge 4 - Dictionaries]()
-### [Challenge 5 - Loops & If Statements]()
-### [Challenge 6 - User-Defined Functions]()
-### [Challenge 7 - Descriptive Statistics]()
-### [Challenge 8 - DataFrames]()
-### [Challenge 9 - Data Filtering]()
-### [Challenge 10 - Group By]()
-### [Challenge 11 - Advance Group By]()
-### [Challenge 12 - Stack and Unstack]()
-### [Challenge 13 - Waiting for upload]()
-### [Challenge 14 - Waiting for upload]()
-### [Challenge 15 - Waiting for upload]()
-### [Challenge 16 - Waiting for upload]()
-### [Challenge 17 - Waiting for upload]()
-### [Challenge 18 - Waiting for upload]()
-### [Challenge 19 - Waiting for upload]()
-### [Challenge 20 - Waiting for upload]()
-### [Challenge 21 - Waiting for upload]()
+### [Challenge 1 - Variables and Numbers](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/A.-Challenge-1)
+
+### [Challenge 2 - Strings and the Print Function](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/B.-Challenge-2)
+
+### [Challenge 3 - Lists](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/C.-Challenge-3)
+
+### [Challenge 4 - Dictionaries](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/D.-Challenge-4)
+
+### [Challenge 5 - Loops & If Statements](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/E.-Challenge-5)
+
+### [Challenge 6 - User-Defined Functions](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/F.-Challenge-6)
+
+### [Challenge 7 - Descriptive Statistics](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/G.-Challenge-7)
+
+### [Challenge 8 - DataFrames](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/H.-Challenge-8)
+
+### [Challenge 9 - Data Filtering](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/I.-Challenge-9)
+
+### [Challenge 10 - Group By](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/J.-Challenge-10)
+
+### [Challenge 11 - Advance Group By](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/K.-Challenge-11)
+
+### [Challenge 12 - Stack and Unstack](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/L.-Challenge-12)
+
+### [Challenge 13 - TBA](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/M.-Challenge-13)
+
+### [Challenge 14 - TBA](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/N.-Challenge-14)
+
+### [Challenge 15 - TBA](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/O.-Challenge-15)
+
+### [Challenge 16 - TBA](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/P.-Challenge-16)
+
+### [Challenge 17 - TBA](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/Q.-Challenge-17)
+
+### [Challenge 18 - TBA](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/R.-Challenge-18)
+
+### [Challenge 19 - TBA](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/S.-Challenge-19)
+
+### [Challenge 20 - TBA](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/T.-Challenge-20)
+
+### [Challenge 21 - TBA](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/U.-Challenge-21)
