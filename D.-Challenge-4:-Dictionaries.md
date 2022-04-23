@@ -1,1 +1,1 @@
-# Challenge 4: Dictionaries (Easy)
+# Challenge 4 - Dictionaries (Easy)
