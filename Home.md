@@ -1,11 +1,13 @@
 Welcome to the Lighthouse-Labs-21-Days-Data-Challenge wiki!
+
 ## Introduction
 Here are the 21-day data (Python) challenge questions! I posted them here so I can practice them in the future. I also kept the story plot to keeps the content exciting as if I was doing the challenge again.
 
-Plot: We are traveling with Dot around the world and applying our data skills to everyday scenarios.
+We are traveling with Dot around the world and applying our data skills to everyday scenarios.
 
 https://data-challenge.lighthouselabs.ca/
-### Challenge 1 - Variables and Numbers (Easy)
+
+### Challenge 1 - Variables and Numbers (Easy) 
 ### Challenge 2 - Strings and the Print Function (Easy)
 ### Challenge 3 - Lists (Easy)
 ### Challenge 4 - Dictionaries (Easy)
