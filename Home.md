@@ -1,4 +1,4 @@
-# Welcome to the Lighthouse-Labs-21-Days-Data-Challenge wiki!
+# Welcome to the Lighthouse-Labs-21-Days-Data-Challenge Wiki!
 
 ## Introduction
 Here are the 21-day data (Python) challenge questions! I posted them here so I can practice them in the future. I also kept the story plot to keeps the content exciting as if I was doing the challenge again.
