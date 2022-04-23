@@ -1,1 +1,22 @@
-[Home]()|[Challenge 1]()|[Challenge 2]()|[Challenge 3]()|[Challenge 4]()|[Challenge 5]()|[Challenge 6]()|[Challenge 7]()|[Challenge 8]()|[Challenge 9]()|[Challenge 10]()|[Challenge 11]()|[Challenge 12]()|[Challenge 13]()|[Challenge 14]()|[Challenge 15]()|[Challenge 16]()|[Challenge 17]()|[Challenge 18]()|[Challenge 19]()|[Challenge 20]()|[Challenge 21]()
+|[ Home ](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/Home)|
+[ Challenge 1 ](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/A.-Challenge-1)|
+[ Challenge 2 ](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/B.-Challenge-2)|
+[ Challenge 3 ](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/C.-Challenge-3)|
+[ Challenge 4 ](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/D.-Challenge-4)|
+[ Challenge 5 ](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/E.-Challenge-5)|
+[ Challenge 6 ](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/F.-Challenge-6)|
+[ Challenge 7 ](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/G.-Challenge-7)|
+[ Challenge 8 ](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/H.-Challenge-8)|
+[ Challenge 9 ](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/I.-Challenge-9)|
+[ Challenge 10 ](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/J.-Challenge-10)|
+[ Challenge 11 ](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/K.-Challenge-11)|
+[ Challenge 12 ](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/L.-Challenge-12)|
+[ Challenge 13 ](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/M.-Challenge-13)|
+[ Challenge 14 ](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/N.-Challenge-14)|
+[ Challenge 15 ](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/O.-Challenge-15)|
+[ Challenge 16 ](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/P.-Challenge-16)|
+[ Challenge 17 ](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/Q.-Challenge-17)|
+[ Challenge 18 ](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/R.-Challenge-18)|
+[ Challenge 19 ](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/S.-Challenge-19)|
+[ Challenge 20 ](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/T.-Challenge-20)|
+[ Challenge 21 ](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/U.-Challenge-21)|
