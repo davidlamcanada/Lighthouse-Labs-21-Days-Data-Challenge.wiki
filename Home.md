@@ -9,8 +9,8 @@ https://data-challenge.lighthouselabs.ca/
 
 ## Challenges
 
-### [Challenge 1 - Variables and Numbers](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/A.-Challenge-1:-Variables-and-Numbers)
-### [Challenge 2 - Strings and the Print Function](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/B.-Challenge-2:-Strings-and-the-Print-Function)
+### [Challenge 1 - Variables and Numbers](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/Challenge-1:-Variables-and-Numbers)
+### [Challenge 2 - Strings and the Print Function](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/Challenge-2:-Strings-and-the-Print-Function)
 ### [Challenge 3 - Lists]()
 ### [Challenge 4 - Dictionaries]()
 ### [Challenge 5 - Loops & If Statements]()
