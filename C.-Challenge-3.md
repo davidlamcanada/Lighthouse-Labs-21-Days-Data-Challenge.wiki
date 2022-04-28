@@ -2,7 +2,7 @@
 
 Dot is at the airport. They accidentally spilled some coffee on their ticket. Help Dot figure out which seat belongs to them. The is formatted as a nested list. 
 
-Hint - We deal with nested lists here therefore we need to first choose the row and then the seat. Be careful about the indexing. It starts from 0 in Python. You can also use -1 to get the last element of the list.
+Hint - Because we are dealing with nested lists, we need to first choose the row and then the seat. Be careful about the indexing. In Python, rows start with 0. We can also use -1 to get the last element of the list.
 
 Note: Our plane section contains three sections of seats in each row and three seats in each section. Here is what the values in the layout mean:
 
