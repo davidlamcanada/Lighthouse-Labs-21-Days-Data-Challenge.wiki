@@ -2,7 +2,7 @@
 
 Dot is currently in Munich, Germany. They will like to calculate how much tip (10%) they would need to pay for their meal. Each course is least under a dictionary. 
 
-Hint - Dictionary meals should 4 values and 4 keys (starters, desserts, mains, beers) . Tip is sum of 4 meals multiply 0.1.
+Hint - Dictionary meals should contain 4 values and 4 keys (starters, desserts, mains, beers) . Tip is sum of 4 meals multiply 0.1.
 
 ***
 
