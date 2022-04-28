@@ -71,7 +71,7 @@ value = price_paid / travel_time
 
 ***
 
-### What is the correct answer?
+## What is the correct answer?
 1. Vancouver --> Toronto --> Munich
 2. Vancouver --> Edmonton --> London
 3. Vancouver --> Ottawa --> Berlin
