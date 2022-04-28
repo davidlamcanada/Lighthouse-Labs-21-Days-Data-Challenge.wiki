@@ -4,10 +4,10 @@ Dot is at the airport. They accidentally spilled some coffee on their ticket. He
 
 Note: Our plane section contains three sections of seats in each row and three seats in each section. Here is what the values in the layout mean:
 
-e = empty seat
-o = occupied seat
-None = aisle (you can't sit here!)
-Capital letters = window seats 
+* e = empty seat
+* o = occupied seat
+* None = aisle (you can't sit here!)
+* Capital letters = window seats 
 
 ***
 * layout = [
@@ -25,6 +25,10 @@ Dot has two conditions for their sitting:
 
 It has to be window seat
 The next seat needs to be empty
+
+***
+
+Hint - We deal with nested lists here therefore we need to first choose the row and then the seat. Be careful about the indexing. It starts from 0 in Python. You can also use -1 to get the last element of the list.
 
 ***
 
