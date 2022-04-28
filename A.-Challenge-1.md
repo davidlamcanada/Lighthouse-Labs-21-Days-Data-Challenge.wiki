@@ -4,7 +4,9 @@ Dot would like to travel to Europe. Help them get the cheapest flight combinatio
 
 Hint - Don't forget to include the layover time.
 
-## First Leg:
+***
+
+First Leg:
 * Vancouver - Toronto: 250 CAD, travel time 3.5 hours
 * Vancouver - Ottawa: 280 CAD, travel time 4 hours
 * Vancouver - Montreal: 240 CAD, travel time 4 hours
@@ -13,7 +15,7 @@ Hint - Don't forget to include the layover time.
 
 ***
 
-## Second Leg:
+Second Leg:
 * Ottawa - Berlin: 1350 CAD, layover: 3.5 hours, travel time 9 hours
 * Montreal - London: 1300 CAD, layover: 2 hours, travel time 8 hours
 * Edmonton - London: 1200 CAD, layover: 5 hours, travel time 10 hours
@@ -26,7 +28,7 @@ value = price_paid / travel_time
 
 ***
 
-## First Leg Price:
+First Leg Price:
 * van_tor_price = 250
 * van_ott_price = 280
 * van_mon_price = 240
@@ -35,7 +37,7 @@ value = price_paid / travel_time
 
 ***
 
-## First Leg Travel Time:
+First Leg Travel Time:
 * van_tor_travel_time = 3.5
 * van_ott_travel_time = 4
 * van_mon_travel_time = 4
@@ -44,7 +46,7 @@ value = price_paid / travel_time
 
 ***
 
-## Second Leg Price:
+Second Leg Price:
 * ott_ber_price = 1350
 * mon_lon_price = 1300
 * edm_lon_price = 1290
@@ -53,7 +55,7 @@ value = price_paid / travel_time
 
 ***
 
-## Second Leg Layover:
+Second Leg Layover:
 * ott_layover = 3.5
 * mon_layover = 2
 * edm_layover = 5
@@ -62,7 +64,7 @@ value = price_paid / travel_time
 
 ***
 
-## Second Leg Travel Time:
+Second Leg Travel Time:
 * ott_ber_travel_time = 9
 * mon_lon_travel_time = 8
 * edm_lon_travel_time = 10
