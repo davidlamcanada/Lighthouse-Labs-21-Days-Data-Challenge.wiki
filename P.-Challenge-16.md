@@ -1,1 +1,1 @@
-# Challenge 16 - TBA
+# Challenge 16 - SQL Join and Group By (Medium)
