@@ -33,15 +33,15 @@ https://data-challenge.lighthouselabs.ca/
 
 ### [Challenge 12 - Stack and Unstack](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/L.-Challenge-12)
 
-### [Challenge 13 - TBA](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/M.-Challenge-13)
+### [Challenge 13 - Simple Plots](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/M.-Challenge-13)
 
-### [Challenge 14 - TBA](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/N.-Challenge-14)
+### [Challenge 14 - Combining Functions](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/N.-Challenge-14)
 
-### [Challenge 15 - TBA](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/O.-Challenge-15)
+### [Challenge 15 - SQL Select and Filter](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/O.-Challenge-15)
 
-### [Challenge 16 - TBA](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/P.-Challenge-16)
+### [Challenge 16 - SQL Join and Group By](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/P.-Challenge-16)
 
-### [Challenge 17 - TBA](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/Q.-Challenge-17)
+### [Challenge 17 - Data Visualization](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/Q.-Challenge-17)
 
 ### [Challenge 18 - TBA](https://github.com/davidlamcanada/Lighthouse-Labs-21-Days-Data-Challenge/wiki/R.-Challenge-18)
 
