@@ -1,1 +1,1 @@
-# Challenge 13 -
+# Challenge 13 - Simple Plots (Easy)
