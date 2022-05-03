@@ -1,6 +1,6 @@
 # Challenge 1 - Variables and Numbers (Easy)
 
-Dot would like to travel to Europe. Help them get the cheapest flight combination based on these ticket prices and travel destinations.
+Dot would like to travel to Europe and beyond. Help them get the cheapest flight combination based on these ticket prices and travel destinations.
 
 Hint - Don't forget to include the layover time.
 
