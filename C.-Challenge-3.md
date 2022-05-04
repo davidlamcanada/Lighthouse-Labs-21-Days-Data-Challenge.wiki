@@ -1,6 +1,6 @@
 # Challenge 3 - Lists (Easy)
 
-Dot is at the airport. They accidentally spilled some coffee on their ticket. Help Dot figure out which seat belongs to them. The is formatted as a nested list. 
+Dot is at the airport. They accidentally spilled some coffee on their ticket. Help Dot figure out which seat belongs to them. Luckily for us, the seat arrangements are formatted as a nested list.
 
 Hint - Because we are dealing with nested lists, we need to first choose the row and then the seat. Be careful about the indexing. In Python, rows start with 0. We can also use -1 to get the last element of the list.
 
