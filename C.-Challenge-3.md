@@ -25,8 +25,8 @@ Note: Our plane section contains three sections of seats in each row and three s
 
 Dot has two conditions for their sitting:
 
-It has to be window seat
-The next seat needs to be empty
+* It has to be window seat
+* The next seat needs to be empty
 
 ***
 
